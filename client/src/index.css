@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-gray-950 text-gray-100 antialiased;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-700 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-600;
+  }
+}
+
+@layer components {
+  .prose-chat {
+    @apply text-gray-100 text-sm leading-relaxed;
+  }
+  .prose-chat p {
+    @apply mb-2 last:mb-0;
+  }
+  .prose-chat code {
+    @apply bg-gray-800 text-indigo-300 px-1.5 py-0.5 rounded text-xs font-mono;
+  }
+  .prose-chat pre {
+    @apply bg-gray-900 border border-gray-700 rounded-lg p-4 overflow-x-auto my-3;
+  }
+  .prose-chat pre code {
+    @apply bg-transparent text-gray-200 p-0;
+  }
+  .prose-chat ul {
+    @apply list-disc list-inside space-y-1 my-2;
+  }
+  .prose-chat ol {
+    @apply list-decimal list-inside space-y-1 my-2;
+  }
+  .prose-chat strong {
+    @apply font-semibold text-white;
+  }
+  .prose-chat h1, .prose-chat h2, .prose-chat h3 {
+    @apply font-semibold text-white mt-3 mb-1;
+  }
+}
